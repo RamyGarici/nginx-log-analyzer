@@ -1,6 +1,6 @@
 #!/bin/bash
 
-[ -f "$1" ] || { echo "Usage: $0 <fichier_log>"; exit 1; }).
+[ -f "$1" ] || { echo "Usage: $0 <fichier_log>"; exit 1; }
 
 cat << 'EOF'
 +----------------------------------+
